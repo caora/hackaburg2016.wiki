@@ -29,3 +29,5 @@
 * In order to see the results of previous discussion rounds, as a user interested in a longer-term discussion, I want to be able to find the previous rounds easily.
 
 * In order to get an overview of the comments in a running discussion, as a user interested in a discussion, I want to be able to sort the comments by rank, position or when they were posted.
+
+* In order to find out whether a particular point has already been raised, as a user interested in a discussion, I want to be able to search for key-words.
