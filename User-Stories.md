@@ -33,3 +33,5 @@
 * In order to find out whether a particular point has already been raised, as a user interested in a discussion, I want to be able to search for key-words.
 
 * In order to be able to find relevant comments later, as a user interested in a discussion, I want to be able to mark comments with a star.
+
+* In order to quickly be able to identify which viewpoint the author of a comment has, as a user interested in a discussion, I want the comments to be colour-coded.
