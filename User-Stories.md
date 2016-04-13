@@ -21,3 +21,16 @@
 * In order to reply to another user's contribution, as a user participating in the discussion, I want to be able to reference previous comments in my comment.
 
 * In order to show which viewpoint I am representing, as a user participating in the discussion, I want to be able to choose a position.
+
+* In order to see discussions which are running, as a user, I want to have a list of all running discussions.
+
+* In order to find discussions on a certain topic, as a user, I want to be able to search for keywords.
+
+* In order to see the results of previous discussion rounds, as a user interested in a longer-term discussion, I want to be able to find the previous rounds easily.
+
+Possible extra use-cases:
+
+* ranking
+* creating categories
+* using tags
+* finding related discussions
