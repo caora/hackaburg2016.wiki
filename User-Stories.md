@@ -1,15 +1,10 @@
 # User Stories
 
 * In order to start a discussion, as an author, I want to be able to create a new thread with a title, a description and possible positions.
-
 * In order to keep track of a discussion, as a user, I want to be able to subscribe to a thread. I want to receive an e-mail with a summary of the round when it ends, and I also want to be notified if a new round is started.
-
 * In order to go straight to the debate, as a new user, i want to be able to subscribe or comment without being logged in.
-
 * In order to save time and get the full benefits of the platform, as a regular user, I want to be able to log in.
-
 * In order to find running threads quickly, as a logged-in user, I want to be able to see running threads I have authored or subscribed to.
-
 * In order to find old threads quickly, as a logged-in user, I want to be able to see old threads which I authored or subscribed to.
 
 * In order to participate in the discussion, as a user, I want to be able to write a comment.
