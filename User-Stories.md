@@ -1,6 +1,6 @@
 # User Stories
 
-* In order to start a discussion, as an author, I want to be able to create a new thread with a title, a description and possible positions.
+* In order to start a discussion, as an author, I want to be able to create a new thread with a title, a description and possible positions. _For simplicity's sake we'll start with just pro, con and possibly neutral_
 
 * In order to keep track of a discussion, as a user, I want to be able to subscribe to a thread. I want to receive an e-mail with a summary of the round when it ends, and I also want to be notified if a new round is started.
 
